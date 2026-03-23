@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+ <style>
+    button {
+        border: none;
+        padding: 8px 23px;
+    }
+    .navbar {
+        padding: 40px 100px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height:43px;
+        background-color: #f1f1f1;
+      }
+      .navbar img {
+        width:120px;
+        padding: 40px 100px;
+        border-radius:50%;
+      
+      }
+
+    .navbar a{
+        font-size:24px;
+        text-decoration: none;
+        color:black;
+    }
+    .menu{
+        display:flex;
+        gap:16px;
+    }
+    main{
+        padding: 40px 100px;
+    }
+    .Box{
+        margin: 0px;
+        height:;
+        width: 450px;
+        border: 2px solid black;
+        padding:12px;
+        background-color: orange;
+        color:white; 
+        position: relative;
+        box-shadow: 10px 10px 5px grey;    
+         /* boder-shadow: x-axis y-axis opacity */
+        
+    }
+    .button{
+        position: absolute;
+        top:6px;
+        right:12px;
+        background-color: red;
+    }
+ </style>
+</head>
+
+<body>
+
+  <!-- navbar start -->
+ <nav>
+    <div class="navbar">
+        <div>
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMwAAADACAMAAAB/Pny7AAAAxlBMVEUxMAD///8AAADW3yIzMgCBgG4vLgDa4yMtLAktLAAlIwDBwbciHwD4+PgHAAAjIQAqKQDg6SQnJgCqsBnHx8LY2NUeHADt7esaGQAWEgBpbA4RDwANCwDHzx/09PHn5+Kvr6RbXAtUUzmbm5Dn8SWPlBW4vx1ISglJSDBycV9jYkxaWUO3t61QTy8gHhWVlIZUVAl/gxKepBgnJiSTk40sKyM+Pg1HRTUsKhR2ehBiYV49PwCuraw5OBk/PiRQUER7enmGhXzSYbZpAAAEvElEQVR4nO3YDXOaSBwGcFz/rmUFWYkiBBRjogajMeZ6tmnu0sv3/1K37IJvyczVtiGZm+fXaaWYJfuwy75gWQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/0eUe+9K7CPiwnEE/4laEct5b1Cpn0N2wuKbLLsJGPNPjENJt99P3cant6naqchi9mU6dHP9xZLZJ8Uh1qspHyQMOe3RsLbldr34lDQfKgxFT/3aAXcenpDmI4WhYHyURZH8h4rqUew4zHuObTxOiwS91qJnjhoR7VVs56Ag8aDNWCQPwxCP1NAWnzqK/B7EuibA6DYKgjgZqcMVK74UrJ1LAvMZHrRXkmSXi8Wz394LQzYLVqNWa7Vk3jvEEXPTyeahrarK7XhTWxRZuLg70+7XU/25lrKsIcl4VfTO0S4MhXFxa2r9Mas8DbGFq6vilXfdt/3iyLlodup19feC7q+a+dG9KNNIu7V9wBZpEYaS8d5zt6o8Dfd0TdI/5ItvggsVQEUY3IU+3Xf08X3ZNsnieMxQYbzl4Zmk4jRFL3tlXA0uTP0Hs4Asad1fmTR+/mhT+3MxMaXpLgxn5mRvZPqaG9qVZqFopSswftEw4bmp/eAxyO+vtCc6W+fMEmTZlqnu4k/GRLcM077UBxuWsGRonqZKm4biS/1rvxzfw6jMQo6uEElZpiFBQaYbZPRVEEnz/KswTDdyFqsxXGx003yMMNFDkcVyyhlHijLNoxfrXpZ+yxcK5NyYnipIDyXMyBO6S//lr3zLMJ9f62bxWmfpDHyxvbckvUmnqdNs2F+6k30xpRIzNEeNPMywa+RN5zZOWRb9Ou+1AcCb6Cz1aXQwkdvhWp/uTB91mNHfuj3LFUCyco8GOPc5qjSMbRdD814/k2T6WP2ifVAXcjZneU9rdiYmzNN/hKldVhumXM1k20nTFuQ8NjsmTbT/s2JmsjQnppt1v+tHwvbNpBlmupu19mTVbj/JycyqZGwmBe6EaZ+FsyLNebz7Uc9kqTcnfvKsC/0T5ufbz8UAIPcHAE1UPGsWnUStPpLQc0LWyDsdCzaDpkmzbRsxm+os9XVgi7ku1PsWShk9peXQrE8uWN7G/u3IV4sF7jtelTOn5OUk3rospu5a6jk0MG3zUKQRd1NzYh2pysZmNdNfLZflk9L4ZPpZrcVvb7/Oh7Wh9Lk1GZzNRHVhKM5ebM7cJ+lvBnuVP8pCzrx3XEYNiGUjp/3yKpOrTmfAf2in95vSsPlRmjRUmxGfiupPVPXFhYk2eIi5KfN5V6Y/LMJwlu5fZnjNVSnVVZ3qwqgFGu/ujaruwrxt2qUJ/DLLevsIseey4u643M+opc3uQm7qh/kV1Kq72nWAZOOWedPk9kdWuc/0+dSMApO7sl2SXZn206KfF+heqwSKmXfZvGeukzaYtOy7vHTVOwESjF1njWxOjG13k5YU54UH/e9dsF9EMrbM5o5qRj0Mm+/IYWyuLsSZXskIeT5rV79/JvKdMPTkwVsL7miebz7k0RsNy/c8TuVrj/IsF2Ho2MX/be99Xm1Yr7whIv2nOPiVCwEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfCz/AqRCWnLepjMaAAAAAElFTkSuQmCC" alt="logo" >
+        </div>
+        <div class="menu">
+            
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html"><button>Login</button> </a>
+                  
+                </li>
+            </ul>
+        </div>
+    </div>
+ </nav>
+    <!-- navbar end -->
+    <main>
+        <section>
+            <div class="Box">
+                <h1>The Box</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis aspernatur odio possimus, reprehenderit similique eaque, cupiditate, laborum praesentium aperiam facilis alias dolor? Laborum eveniet ut, neque deserunt ipsam, numquam in ab itaque, tempore impedit facilis? Eveniet minima voluptates facere veniam alias. Delectus accusantium magnam debitis.</p>
+                <button class="button">X</button>
+            </div>
+        </section>
+        <section></section>
+        <section></section>
+        <section></section>
+    </main>
+</body>
+
+</html>
